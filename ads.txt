@@ -1,3 +1,13 @@
+go.redirectingat.com
+www.awin1.com
+cmp.osano.com
+cmp.inmobi.com
+vk.com/rtrg
+app.adjust.com
+app.appsflyer.com
+tags.crwdcntrl.net
+api.taboola.com
+cdn.taboola.com
 advertising-api-eu.amazon.com
 ads.microsoft.com
 metrika.yandex.ru
