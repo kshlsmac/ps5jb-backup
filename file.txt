@@ -38,7 +38,7 @@ o0.ingest.sentry.io
 cdn.lr-ingest.com
 r.lr-ingest.com
 juicyads.com
-connect.facebook.net
+
 graph.facebook.com
 tr.facebook.com
 analytics.x.com
